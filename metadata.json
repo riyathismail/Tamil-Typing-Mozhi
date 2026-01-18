@@ -1,0 +1,7 @@
+{
+  "name": "Mozhi Voice Type",
+  "description": "A real-time voice typing and dictation tool supporting Tamil and English using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
